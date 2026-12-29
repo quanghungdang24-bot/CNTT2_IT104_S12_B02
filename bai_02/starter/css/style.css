@@ -173,6 +173,7 @@ main {
   background-color: #1d4ed8;
 }
 
+/* Từ 768 px (máy tính bảng): tăng lề hai bên, đổi lưới sang 2 cột */
 @media (min-width: 768px) {
   .site-header {
     padding: 12px 32px;
